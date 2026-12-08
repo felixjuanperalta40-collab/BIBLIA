@@ -1,0 +1,28 @@
+BIBLIA PROFÉTICA · RV1909 OFFLINE
+
+Esta edición conserva el lector, los 66 libros, escuela profética, investigación, predicaciones y notas locales.
+
+CAMBIO SOLICITADO
+En cada módulo, los versículos base aparecen inmediatamente debajo del título y antes del objetivo y desarrollo. En el lector bíblico, el texto de los versículos aparece antes del área de apuntes.
+
+TEXTO BÍBLICO Y LICENCIA
+La aplicación no incorpora por defecto una copia íntegra de la Biblia. Para completar la lectura offline, importa el archivo USFM de Reina-Valera 1909 (dominio público). Descarga la fuente pública aquí:
+https://ebible.org/bible/details.php?id=spaRV1909
+En esa página selecciona “USFM” y luego importa el archivo .zip si el importador lo acepta tras descomprimirlo, o el archivo .usfm correspondiente desde Biblia > Importar Biblia.
+
+La Reina-Valera 1909 es de dominio público según eBible.org y Open.Bible. RVR1960 no es de dominio público; requiere autorización/licencia. No se incluye ni se presenta RV1909 como si fuera RVR1960.
+
+INSTALACIÓN
+1. Descomprime el ZIP.
+2. Sube el contenido de la carpeta a GitHub Pages o un hosting HTTPS.
+3. Abre el sitio y entra en Biblia > Importar Biblia.
+4. Importa el archivo USFM de RV1909. El texto se guarda en IndexedDB en ese dispositivo.
+5. Instala desde el menú del navegador para usarla como aplicación.
+
+FORMATOS ADMITIDOS POR EL IMPORTADOR
+- USFM (.usfm / .sfm)
+- JSON estructurado
+- TXT estructurado
+
+NOTA DE VERIFICACIÓN
+La interfaz y el orden visual han sido actualizados. No se ha podido descargar ni empaquetar aquí el corpus bíblico completo desde el servidor externo; por eso el ZIP no afirma contener los 31.000+ versículos. Es necesario importar el archivo público indicado arriba para habilitar la lectura completa sin conexión.

@@ -1,1 +1,11 @@
-{"name":"Biblia Profética RVR1960","short_name":"Biblia Profética","start_url":"./","display":"standalone","background_color":"#f3f5f8","theme_color":"#101b2d","description":"Biblia de estudio, escuela profética y taller de predicaciones.","icons":[]}
+{
+  "name": "Biblia Profética Offline",
+  "short_name": "Biblia Profética",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#101b2d",
+  "lang": "es",
+  "description": "Biblia de estudio, escuela profética, investigación y predicaciones sin conexión."
+}
